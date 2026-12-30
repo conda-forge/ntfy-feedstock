@@ -1,5 +1,5 @@
 context:
-  version: "2.40.0"
+  version: "2.41.0"
 
 package:
   name: ntfy
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/binwiederhier/ntfy/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 557f5dd74184227822f4c6117af4a823f8ff54ce1ebc852e48dfb15c2b34935a
+  sha256: 103d4ed7ae25581b334cc80ea78aa9ec743a1f3cfa7ac25b2a893e9ff7c3a64c
   target_directory: src
 
 build:
